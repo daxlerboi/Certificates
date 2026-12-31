@@ -1,6 +1,6 @@
 # Certificates
 
-A collection of professional certificates and learning achievements earned by **daxler boi (Iakitbok Nongrum)**, documenting continuous learning across artificial intelligence, agentic AI, data literacy, and related technology fields.
+A collection of professional certificates and learning achievements earned by **daxlerboi (Iakitbok Nongrum)**, documenting continuous learning across artificial intelligence, agentic AI, data literacy, and related technology fields.
 
 ## About
 
